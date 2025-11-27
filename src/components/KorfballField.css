@@ -1,0 +1,65 @@
+.korfball-field-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.korfball-field {
+  width: 100%;
+  height: auto;
+  cursor: crosshair;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: box-shadow 0.2s ease;
+}
+
+.korfball-field:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+.shot-marker {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.shot-marker:hover {
+  transform: scale(1.2);
+}
+
+.korf {
+  filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.3));
+}
+
+.field-legend {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 12px;
+  padding: 8px;
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 6px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #374151;
+}
+
+.legend-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.legend-dot.goal {
+  background-color: #22c55e;
+}
+
+.legend-dot.miss {
+  background-color: #ef4444;
+}
