@@ -1,0 +1,187 @@
+.shot-log {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.shot-log.empty {
+  padding: 40px 20px;
+  text-align: center;
+  color: #6b7280;
+}
+
+.shot-log.empty p {
+  margin: 0;
+}
+
+.shot-log.empty .hint {
+  font-size: 14px;
+  color: #9ca3af;
+  margin-top: 8px;
+}
+
+.log-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.log-header h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #111827;
+}
+
+.shot-count {
+  background: #3b82f6;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.log-list {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.log-item {
+  padding: 12px 20px;
+  border-bottom: 1px solid #f3f4f6;
+  transition: background 0.2s;
+}
+
+.log-item:hover {
+  background: #f9fafb;
+}
+
+.log-item:last-child {
+  border-bottom: none;
+}
+
+.log-item.result-goal {
+  border-left: 4px solid #22c55e;
+}
+
+.log-item.result-miss {
+  border-left: 4px solid #ef4444;
+}
+
+.log-item.result-blocked {
+  border-left: 4px solid #f59e0b;
+}
+
+.log-item.result-saved {
+  border-left: 4px solid #8b5cf6;
+}
+
+.log-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.result-indicator {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+}
+
+.result-indicator.goal {
+  background: #22c55e;
+}
+
+.result-indicator.miss {
+  background: #ef4444;
+}
+
+.result-indicator.blocked {
+  background: #f59e0b;
+}
+
+.result-indicator.saved {
+  background: #8b5cf6;
+}
+
+.log-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.player-name {
+  font-weight: 600;
+  color: #111827;
+}
+
+.shot-type {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.result-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.result-badge.goal {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.result-badge.miss {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.result-badge.blocked {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.result-badge.saved {
+  background: #ede9fe;
+  color: #5b21b6;
+}
+
+.log-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 8px;
+  padding-left: 40px;
+}
+
+.meta-item {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.delete-shot-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  opacity: 0.5;
+  transition: opacity 0.2s;
+  padding: 4px;
+  margin-left: auto;
+}
+
+.delete-shot-btn:hover {
+  opacity: 1;
+}
