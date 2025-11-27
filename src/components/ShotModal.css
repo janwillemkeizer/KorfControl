@@ -130,6 +130,56 @@ form {
   border-color: #3b82f6;
 }
 
+.player-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 8px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.player-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 8px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.player-button:hover {
+  border-color: #3b82f6;
+  background: #eff6ff;
+}
+
+.player-button.selected {
+  border-color: #3b82f6;
+  background: #3b82f6;
+  color: white;
+}
+
+.player-button .player-num {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.player-button .player-name {
+  font-size: 11px;
+  margin-top: 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.player-button.selected .player-num,
+.player-button.selected .player-name {
+  color: white;
+}
+
 .button-group {
   display: flex;
   flex-wrap: wrap;

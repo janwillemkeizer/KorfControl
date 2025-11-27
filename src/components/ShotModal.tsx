@@ -66,20 +66,22 @@ export const ShotModal: React.FC<ShotModalProps> = ({
 
         <form onSubmit={handleSubmit}>
           <div className="form-group">
-            <label htmlFor="player">Speler *</label>
-            <select
-              id="player"
-              value={selectedPlayer}
-              onChange={(e) => setSelectedPlayer(e.target.value)}
-              required
-            >
-              <option value="">-- Selecteer speler --</option>
-              {players.map((player) => (
-                <option key={player.id} value={player.id}>
-                  #{player.number} - {player.name} ({player.gender})
-                </option>
-              ))}
-            </select>
+            <label>Speler *</label>
+            <div className="player-grid">
+              {players
+                .sort((a, b) => a.number - b.number)
+                .map((player) => (
+                  <button
+                    key={player.id}
+                    type="button"
+                    className={`player-button ${selectedPlayer === player.id ? 'selected' : ''}`}
+                    onClick={() => setSelectedPlayer(player.id)}
+                  >
+                    <span className="player-num">#{player.number}</span>
+                    <span className="player-name">{player.name}</span>
+                  </button>
+                ))}
+            </div>
           </div>
 
           <div className="form-group">
